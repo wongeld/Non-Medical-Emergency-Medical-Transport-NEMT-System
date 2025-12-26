@@ -1,0 +1,4 @@
+# This file ensures the uploads directory is created
+# Uploaded files will be stored in subdirectories:
+# - /uploads/drivers/ - for driver photos
+# - /uploads/vehicles/ - for vehicle photos
